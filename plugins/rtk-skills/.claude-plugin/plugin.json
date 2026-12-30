@@ -1,0 +1,10 @@
+{
+  "name": "rtk-skills",
+  "description": "12 Claude Code skills from rtk-ai/rtk",
+  "version": "1.0.0",
+  "author": {
+    "name": "RTK AI Labs"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/rtk-ai/rtk"
+}

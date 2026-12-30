@@ -1,0 +1,28 @@
+{
+  "name": "dieta-do-claude",
+  "owner": {
+    "name": "vocaro22"
+  },
+  "metadata": {
+    "description": "Claude Code skills packaged from rtk-ai/rtk",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rtk-skills",
+      "source": "./plugins/rtk-skills",
+      "description": "12 Claude Code skills from rtk-ai/rtk",
+      "version": "1.0.0",
+      "author": {
+        "name": "RTK AI Labs"
+      },
+      "license": "Apache-2.0",
+      "category": "development",
+      "tags": [
+        "claude-code",
+        "skills",
+        "rtk"
+      ]
+    }
+  ]
+}
